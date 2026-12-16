@@ -1,3 +1,10 @@
+## 2026-12-16 新发现
+
+- No new qualifying resources found this search (today is 2026-12-16).
+- Events: none qualify. The lean4-branch events.yaml on GitHub raw is unchanged since 2026-12-15, with the Mathlib 10th Anniversary Conference and Retreat (Jul 2027) at the top. Lean Refactor Arena ended 2026-12-12. These events are general, with no geometry or analysis focus and no confirmed registration deadline later than today, so they were skipped: Leaning In! 2027, Lean Together 2027, the second mathlib reviewer bootcamp, Bonn Metaprogramming/Advancing Mathlib and Mathlib 10th Anniversary. SLMath AxIOM (application deadline 2026-04-30，今天是2026-12-16，已过期) was skipped. leanprover-community.github.io and export.arxiv.org were blocked by the proxy (403).
+- arXiv math.DG/math.AP: I used web search because arXiv could not be reached directly. No 2612.* Lean papers surfaced. The hits (2602.13247, 2603.17457, 2604.05984, 2605.01028, 2608.21502, 2509.04922, 2602.12891) are already logged. 2108.00484 is from 2021, so it was skipped. 2509.13142 (dimensional analysis in Lean, physics.chem-ph) is out of scope, so it was skipped.
+- mathlib4 `help-wanted`: not confirmed this run. The GitHub API was denied for this repository, and the github.com issues page showed 0 results, which is probably a rendering artifact. The last confirmed state (2026-12-15) was 13 open issues, with only #33018 Invariance of domain in scope, already recorded.
+
 ## 2026-12-15 新发现
 
 - No new qualifying resources found this search (today is 2026-12-15).
